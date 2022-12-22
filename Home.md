@@ -1,1 +1,1 @@
-Welcome to the mc-mods wiki!
+how do i remove pages 💀
