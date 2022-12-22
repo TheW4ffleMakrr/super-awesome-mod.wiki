@@ -1,0 +1,1 @@
+The Nuclear Drill Requires A Very Rare, Radioactive Material Known As Francium. Although It's Quite Expensive, It Basically Has Unlimited Durability, High Mining Speed, And Ludicrous Attack Damage.
